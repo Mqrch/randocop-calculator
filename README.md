@@ -1,11 +1,14 @@
-A simple randocop probability calculator for [mafia.gg](https://mafia.gg)
+A simple randocop probability calculator for [mafia.gg](https://mafia.gg).
 
-Useful for the following roles that sees self as Cop:
+Useful for the following roles that see self as Cop:
 
-Real Cop: Shows accurate results
-Insane Cop: Shows opposite results
-Confused Cop: Shows random results
-Paranoid Cop: Always shows sided results
-Naive Cop: Always shows not sided results
+| Role | Report |
+| :------------- | :------------- |
+| Real Cop | Shows accurate results |
+| Insane Cop | Shows opposite results |
+| Confused Cop | Shows random results |
+| Paranoid Cop | Always shows sided |
+| Naive Cop | Always shows not sided |  
 
-More info can be found [here](https://mafia.gg/guide/roles)
+
+More info can be found [here](https://mafia.gg/guide/roles).
